@@ -1,0 +1,2 @@
+# Secure Password Generator uses Python 3.11+ standard library modules only (tkinter, secrets, string, math).
+# On Debian/Ubuntu Linux, install Tkinter via: sudo apt install python3-tk
